@@ -1,0 +1,52 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Decodage SSVEP (simulation)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "args": ["--simulate", "--no-link", "--duration", "30"],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Décodage EEG (Muse auto)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "args": ["--muse-auto", "--host", "192.168.4.1", "--port", "8080", "--duration", "60"],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Décodage EEG (Muse LSL manuel + cible TCP)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "args": ["--host", "192.168.4.1", "--port", "8080", "--duration", "60"],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Calibration (simulation)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/calibrate.py",
+            "args": ["--simulate", "--duration", "20"],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Enregistrement CSV (simulation)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/record.py",
+            "args": ["--simulate", "--paradigm", "all", "--duration", "10"],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Tests",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/tests/test_pipeline.py",
+            "console": "integratedTerminal"
+        }
+    ]
+}

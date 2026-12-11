@@ -1,0 +1,11 @@
+{
+  "brique1_dir": "brique1",
+  "rover_host": "192.168.4.1",
+  "rover_port": 8080,
+  "quest_host": "192.168.4.10",
+  "quest_port": 8081,
+  "paradigm": "ssvep",
+  "duration_sec": 60,
+  "wait_sec": 60,
+  "calibration": null
+}

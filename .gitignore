@@ -1,0 +1,42 @@
+# --- Config & secrets (jamais versionnés) ---
+config.json
+brique3/src/config.h
+
+# --- Résultats de session & logs ---
+logs/
+results/
+brique1/results/
+brique1/logs/
+brique1/muselsl.log
+brique1/calibration.json
+*.csv
+
+# --- Environnements Python ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# --- Brique 2 (Unity) : généré par l'éditeur, jamais versionné ---
+brique2/[Ll]ibrary/
+brique2/[Tt]emp/
+brique2/[Oo]bj/
+brique2/[Bb]uild/
+brique2/[Bb]uilds/
+brique2/[Ll]ogs/
+brique2/[Uu]ser[Ss]ettings/
+brique2/[Mm]emoryCaptures/
+brique2/.vscode/
+brique2/*.csproj
+brique2/*.sln
+brique2/*.user
+brique2/*.unityproj
+
+# --- Brique 3 (ESP32 / PlatformIO) ---
+brique3/.pio/
+brique3/.vscode/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
